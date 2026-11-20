@@ -1,0 +1,30 @@
+// Workspace Name
+workspace "browser"
+workspace "note_and_planner"
+
+// App for each workspace
+window-rule {
+    match app-id="librewolf"
+    open-on-workspace "browser"
+    open-maximized true
+}
+
+window-rule {
+    match app-id="vivaldi-stable"
+    open-on-workspace "browser"
+    open-maximized true
+}
+
+window-rule {
+    match app-id="obsidian"
+    open-maximized true
+    open-on-workspace "note_and_planner"
+}
+
+window-rule {
+    match app-id="superproductivity-bin"
+    open-maximized true
+    open-on-workspace "note_and_planner"
+}
+
+
